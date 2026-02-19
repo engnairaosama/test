@@ -1,0 +1,63 @@
+html{
+    background-image: url("background.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+body{
+    background-color: rgb(255, 255, 255 , 0.75);
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+}
+h1 , p{
+    text-align: center;
+    margin: auto;
+}
+label{
+    display: block;
+    margin: 1em;
+}
+input,select{
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    padding: 0.3em;
+    background-color: #fbfbfb;
+    border: 1px solid #ccc;
+    resize: vertical;
+    border-radius: 10px;
+}
+input[type=checkbox],input[type=radio]{
+    display: inline;
+    width: auto;
+}
+.inline-label{
+    display: inline;
+    width: auto;
+}
+option{
+    color: black;
+    background-color: white;
+}
+select{
+    color: indigo;
+}
+input[type=submit]:hover,
+input[type=submit]:focus{
+outline: none;
+background-color: rgb(68, 194, 68);
+}
+input[type=reset]:hover,
+input[type=reset]:focus{
+    outline: none;
+    background-color: rgb(225, 29, 29);
+}
+input[type=reset],
+input[type=submit]{
+    background-color: rgb(50, 50, 216);
+    color: white;
+    border-radius: 10px;
+}
